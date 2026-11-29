@@ -7,3 +7,8 @@
 This repository is public. Keep private operational handovers, credentials,
 database/media archives and business exports outside it. Repository names and
 public documentation links should remain aligned with the actual Git origins.
+
+For the complete local folder layout and agent entry points, start with
+[docs/LOCAL-WORKSPACE.md](docs/LOCAL-WORKSPACE.md). The parent folder contains
+only repositories; private handover and data material live in the backend
+repository's ignored `.local/` directory.

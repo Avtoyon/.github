@@ -30,8 +30,9 @@ git clone git@github.com:Avtoyon/homepage.git
 git clone git@github.com:Avtoyon/.github.git github-org-profile
 ```
 
-If a local root `HANDOVER.md` is provided, read it before overwriting working
-copies. Inspect Git status first: documentation commits do not automatically
+For the repository-only folder layout, read [the local workspace guide](LOCAL-WORKSPACE.md).
+If `auto-crm/.local/HANDOVER.md` is supplied in that full workspace, read it
+before overwriting working copies. Inspect Git status first: documentation commits do not automatically
 include pending application patches or deployment artifacts. A target hostname
 in a README does not establish current public availability.
 
