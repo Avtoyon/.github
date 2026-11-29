@@ -16,4 +16,3 @@ stock movements, transfers, stocktaking, payments, balances, labels and reports.
 | [homepage](https://github.com/Avtoyon/homepage) | Public business homepage and customer content |
 
 Start with the [repository and documentation guide](https://github.com/Avtoyon/.github/blob/main/docs/WORKSPACE.md).
-The historical repository names are retained for compatibility.
