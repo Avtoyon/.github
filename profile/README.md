@@ -2,11 +2,11 @@
 
 **AvtoYon** is an auto parts store in Uzbekistan 🇺🇿.
 
-We supply quality spare parts and accessories for cars, helping drivers and
-workshops find the right part quickly.
+We sell automotive spare parts and accessories in Qarshi, Uzbekistan.
 
-🌐 [avtoyon.uz](https://avtoyon.uz)
+🌐 [autoyon.uz](https://autoyon.uz)
 
 ---
 
-This GitHub organization hosts AvtoYon's internal software.
+This organization hosts Autoyon, our retail and inventory management software,
+including the staff web application, backend and public business homepage.
