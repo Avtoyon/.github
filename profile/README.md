@@ -1,12 +1,19 @@
 # AvtoYon
 
-**AvtoYon** is an auto parts store in Uzbekistan 🇺🇿.
+Automotive spare parts and accessories in Qarshi, Uzbekistan.
 
-We sell automotive spare parts and accessories in Qarshi, Uzbekistan.
+[Business website](https://autoyon.uz)
 
-🌐 [autoyon.uz](https://autoyon.uz)
+## Autoyon software
 
----
+Autoyon supports our retail/POS, inventory and store operations: sales, purchases,
+stock movements, transfers, stocktaking, payments, balances, labels and reports.
 
-This organization hosts Autoyon, our retail and inventory management software,
-including the staff web application, backend and public business homepage.
+| Repository | Purpose |
+| --- | --- |
+| [auto-crm](https://github.com/Avtoyon/auto-crm) | Application backend and API |
+| [avtocrm](https://github.com/Avtoyon/avtocrm) | Staff operations web application |
+| [homepage](https://github.com/Avtoyon/homepage) | Public business homepage and customer content |
+
+Start with the [repository and documentation guide](https://github.com/Avtoyon/.github/blob/main/docs/WORKSPACE.md).
+The historical repository names are retained for compatibility.
