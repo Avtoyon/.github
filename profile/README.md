@@ -11,8 +11,8 @@ stock movements, transfers, stocktaking, payments, balances, labels and reports.
 
 | Repository | Purpose |
 | --- | --- |
-| [auto-crm](https://github.com/Avtoyon/auto-crm) | Application backend and API |
-| [avtocrm](https://github.com/Avtoyon/avtocrm) | Staff operations web application |
+| [backend](https://github.com/Avtoyon/backend) | Application backend and API |
+| [frontend](https://github.com/Avtoyon/frontend) | Staff operations web application |
 | [homepage](https://github.com/Avtoyon/homepage) | Public business homepage and customer content |
 
 Start with the [repository and documentation guide](https://github.com/Avtoyon/.github/blob/main/docs/WORKSPACE.md).

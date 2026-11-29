@@ -1,15 +1,15 @@
 # Autoyon repository guide
 
 Autoyon is automotive retail/POS, inventory and store-management software. The
-public business brand artwork says AVTOYON. The repository names `auto-crm` and
-`avtocrm` are legacy technical identifiers, not the product category.
+public business brand artwork says AVTOYON. Repositories are named by role:
+`backend`, `frontend` and `homepage`.
 
 ## Components and maintained documentation
 
 | Repository | Role / intended domain | Start here |
 | --- | --- | --- |
-| [auto-crm](https://github.com/Avtoyon/auto-crm) | Django backend, `api.autoyon.uz` | [README](https://github.com/Avtoyon/auto-crm/blob/main/README.md), [docs index](https://github.com/Avtoyon/auto-crm/blob/main/docs/README.md) |
-| [avtocrm](https://github.com/Avtoyon/avtocrm) | React staff application, `app.autoyon.uz` | [README](https://github.com/Avtoyon/avtocrm/blob/main/README.md), [docs index](https://github.com/Avtoyon/avtocrm/blob/main/docs/README.md) |
+| [backend](https://github.com/Avtoyon/backend) | Django backend, `api.autoyon.uz` | [README](https://github.com/Avtoyon/backend/blob/main/README.md), [docs index](https://github.com/Avtoyon/backend/blob/main/docs/README.md) |
+| [frontend](https://github.com/Avtoyon/frontend) | React staff application, `app.autoyon.uz` | [README](https://github.com/Avtoyon/frontend/blob/main/README.md), [docs index](https://github.com/Avtoyon/frontend/blob/main/docs/README.md) |
 | [homepage](https://github.com/Avtoyon/homepage) | Static public business homepage, `autoyon.uz` | [README](https://github.com/Avtoyon/homepage/blob/main/README.md), [design guide](https://github.com/Avtoyon/homepage/blob/main/DESIGN.md), [docs index](https://github.com/Avtoyon/homepage/blob/main/docs/README.md) |
 | [.github](https://github.com/Avtoyon/.github) | Organization profile and this navigation guide | [Profile source](../profile/README.md) |
 
@@ -21,17 +21,17 @@ contracts into frontend documentation where they can drift.
 
 ## Starting from a local workspace
 
-Clone the repositories as siblings; their existing folder names are intentional:
+Clone the repositories as siblings using their current names:
 
 ```sh
-git clone git@github.com:Avtoyon/auto-crm.git
-git clone git@github.com:Avtoyon/avtocrm.git
+git clone git@github.com:Avtoyon/backend.git
+git clone git@github.com:Avtoyon/frontend.git
 git clone git@github.com:Avtoyon/homepage.git
 git clone git@github.com:Avtoyon/.github.git github-org-profile
 ```
 
 For the repository-only folder layout, read [the local workspace guide](LOCAL-WORKSPACE.md).
-If `auto-crm/.local/HANDOVER.md` is supplied in that full workspace, read it
+If `backend/.local/HANDOVER.md` is supplied in that full workspace, read it
 before overwriting working copies. Inspect Git status first: documentation commits do not automatically
 include pending application patches or deployment artifacts. A target hostname
 in a README does not establish current public availability.

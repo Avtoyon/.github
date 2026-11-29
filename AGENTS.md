@@ -12,7 +12,7 @@ Do not claim organization settings, live availability or tests were changed or
 verified merely because the profile Markdown was updated.
 
 Read docs/LOCAL-WORKSPACE.md for sibling repository locations. The complete local
-operational handover is `../auto-crm/.local/HANDOVER.md` when supplied; its
+operational handover is `../backend/.local/HANDOVER.md` when supplied; its
 contents must remain outside this public organization repository. Run tools from
 inside the selected repository so the parent folder stays repository-only.
 
